@@ -129,4 +129,4 @@ scaling the platform nationwide.
 - [`docs/SeniorProjectPPT_hayat.pptx`](docs/SeniorProjectPPT_hayat.pptx) — defense presentation
 
 ---
-Part of the [ahmim770.github.io](https://ahmim770.github.io) portfolio · see also [hayat-web](https://github.com/ahmim770/hayat-web)
+Part of the [almuhanna-a.github.io](https://almuhanna-a.github.io) portfolio · see also [hayat-web](https://github.com/Almuhanna-A/hayat-web)
